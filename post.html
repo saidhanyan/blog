@@ -28,7 +28,7 @@
 <script src="posts.js"></script>
 <script src="app.js"></script>
 <script>
-  document.getElementById("footer-text").textContent = SITE_TITLE + " — " + new Date().getFullYear();
+  document.getElementById("footer-text").textContent = SITE_TITLE;
 
   const slug = getQueryParam("slug");
   const post = POSTS.find((p) => p.slug === slug);
