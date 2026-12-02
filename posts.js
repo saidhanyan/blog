@@ -85,7 +85,7 @@ One of the draft readers for this essay asked me, **"You say assess a person but
 
 It's hard. Nobody is consciously assessing other people unless and until they are expecting a serious relationship between them (or are we?). So, I tried to work backward to reason why my mom seemed so credible to confess to in order to find the answers to that question. And, for myself, these came out to be the answers; for another person, the answers can be different. My answers: 
 
-**1.** Unless and until a person has spent a lot of time with another person, they cannot have a proper assessment of the other person.
+**1.** Unless and until a person has spent a lot (I know lot is a vague word, but you get it right?) of time with another person, they cannot have a proper assessment of the other person.
 
 **2.** Unless and until a person has experienced a variety of emotions with another person, they cannot have a proper assessment of the person.
 
