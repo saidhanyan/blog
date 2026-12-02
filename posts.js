@@ -61,6 +61,8 @@ A sentence ago, you would have felt uncertain and after a short but intense effo
 
 Chlorine is a metaphorical song by Twenty One Pilots which talks about writing songs and how it's a hard yet a cleansing process. Writing is no different from it. To put feelings into words until you reach the desired perfection is fatiguing, although you'll not always want to reach perfection. Have fun getting the metaphors.
 
+## Chorus
+
 > Sippin' on straight chlorine, let the vibes slide over me
 > This beat is a chemical, beat is a chemical
 > When I leave don't save my seat, I'll be back when it's all complete
@@ -134,7 +136,7 @@ Then, if you apply those filters and hit search, the results will show you some 
 
 Smoke + Mirrors is an album by **Imagine Dragons** whose title song is **"Smoke and Mirrors"**. This song perfectly captures one's inner turmoil when they are suffering with their images. I'll just drop the song's chorus here, you can listen to the song to get the feel.
 
-## Chorus:
+## Chorus
 
 > All I believe, is it a dream
 > That comes crashing down on me?
