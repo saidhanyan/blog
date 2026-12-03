@@ -43,8 +43,8 @@ const POSTS = [
   // ---------- NEW POSTS GO HERE ----------
 
    {
-      slug: "the-why-of-writing",
-      title: "The WHY of writing",
+      slug: "the-why-of-my-writing",
+      title: "The WHY of MY writing",
       date: "2026-12-02",
       content: `
 When I sit and think about things that make my life better or make it feel like more in-control, "writing" has always come atop. Having been insisted to write, write and write by a lot of people I look up to (offline and online), I've developed the habit a few years back.
