@@ -57,6 +57,8 @@ When you compress information into sentences like that and then when you read it
 
 A sentence ago, you would have felt uncertain and after a short but intense effort to understand what you've been dealing with and put them in words, suddenly meaning is all over the place. It feels too good, like watching an Avalanche from afar, an Avalanche of **Meaning**, **Comprehension** and **Content**.
 
+<img src="images/why-of-writing/avalanche.png" alt="An Avalanche" style="max-width: 100%; height: auto;">
+
 ## EXTRA
 
 Chlorine is a metaphorical song by Twenty One Pilots which talks about writing songs and how it's a hard yet a cleansing process. Writing is no different from it. To put feelings into words until you reach the desired perfection is fatiguing, although you'll not always want to reach perfection. Have fun getting the metaphors.
