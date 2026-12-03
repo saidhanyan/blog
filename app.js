@@ -2,11 +2,9 @@
 // You shouldn't need to touch this file — see posts.js to write.
 
 const SITE_TITLE = "Logueum";
-const SITE_TAGLINE = `Logueum is not officially a word. I coined it, accidentally. In English, logue means reason, discourse, speech, etc.. things that deal with words and meanings. 
-  
-  In Greek, -eum is a suffix used to name places. 
-  
-  I consider my blog a space for reasoning with oneself. Hence, Logueum. Welcome.`;
+const SITE_TAGLINE = `Logueum is a neoclassical compound. In English, "logue" is a suffix and means reason, discourse, speech, etc.- things that deal with words and meanings. 
+In Greek, -eum is a suffix used to name places. I consider my blog a space for reasoning with oneself. 
+Hence, Logueum. Welcome.`;
 
 // The people who usually read your drafts before you publish.
 // Used automatically on every post, unless a post's own entry in
