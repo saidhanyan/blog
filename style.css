@@ -109,6 +109,38 @@ body {
   text-decoration: underline;
 }
 
+.definition {
+  position: relative;
+  display: inline-block;
+}
+
+.definition-tooltip {
+  position: absolute;
+  z-index: 1;
+  bottom: 100%;
+  left: 0;
+  width: min(14rem, 60vw);
+  padding: 10px 14px;
+  border: 1px solid #d5ddd2;
+  border-radius: 8px;
+  background: #f7f9f5;
+  color: #253627;
+  box-shadow: 0 4px 14px #25362724;
+  font-size: 0.875rem;
+  font-style: normal;
+  line-height: 1.45;
+  word-spacing: normal;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 120ms ease;
+}
+
+.definition:hover .definition-tooltip,
+.definition:focus-within .definition-tooltip {
+  opacity: 1;
+  pointer-events: auto;
+}
+
 /* -------------------- Post list -------------------- */
 
 .post-list {
