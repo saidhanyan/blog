@@ -105,6 +105,10 @@ body {
   max-width: 62ch;
 }
 
+.masthead .tagline a {
+  text-decoration: underline;
+}
+
 /* -------------------- Post list -------------------- */
 
 .post-list {
