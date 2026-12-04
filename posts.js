@@ -47,7 +47,7 @@ const POSTS = [
       title: "The WHY of MY writing",
       date: "2026-12-02",
       content: `
-When I sit and think about things that make my life better or make it feel like more in-control, "writing" has always come atop. Having been insisted to write, write and write by a lot of people I look up to (offline and online), I've developed the habit a few years back.
+When I sit and think about things that make my life better or make it feel more in control, "writing" has always come atop. Having been insisted to write, write and write by a lot of people I look up to (offline and online), I've developed the habit a few years back.
 
 I used to hear people talk about their 20s and the uncertainty it casts upon them, now I'm in my 20s and the uncertainty is grueling. Even though I'm just getting started in my 20s, writing's been my best friend so far in times of ambiguity; it helps clear the clutter like no other thing.
 
@@ -86,7 +86,7 @@ You can see this in all scales. On a personal scale, lack of expression can take
 
 So, what is with the title **"Smoke & Mirrors of the Self"**?
 
-Smoke and Mirrors is everything that is used to present a partial truth to hide the full truth because the full truth doesn't seem to be attractive. It's an idiom named after a famous magic trick which used mirrors and smoke to create an illusion.
+Smoke and Mirrors is everything that is used to present a partial truth to hide the full truth because the full truth doesn't seem to be attractive. It's an idiom named after a famous magic trick that used mirrors and smoke to create an illusion.
 
 The images we create about ourselves are exactly like Smoke & Mirrors that deceive and distract not only others but also us from the truth because we forget the truth when we repeat lies.
 
