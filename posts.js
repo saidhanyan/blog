@@ -61,7 +61,7 @@ A sentence ago, you would have felt uncertain but after a short but intense effo
 
 ## EXTRA
 
-Chlorine is a metaphorical song by Twenty One Pilots that talks about writing songs and how it's a hard yet cleansing process. Writing is no different from it. To put feelings into words until you reach the desired perfection is fatiguing, although you'll not always want to reach perfection. Have fun getting the metaphors.
+*Chlorine* is a metaphorical song by Twenty One Pilots that talks about writing songs and how it's a hard yet cleansing process. Writing is no different from it. To put feelings into words until you reach the desired perfection is fatiguing, although you'll not always want to reach perfection. Have fun getting the metaphors.
 
 ## Chorus
 
