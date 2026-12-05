@@ -4,6 +4,7 @@
    ============================================================ */
 
 @import url('https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+Tamil:wght@400;500&family=Lora:ital,wght@1,400;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&display=swap');
 
 :root {
   --bg: #EEF0EA;
@@ -78,14 +79,33 @@ body {
   margin-bottom: 14px;
 }
 
-.masthead h1 {
-  font-family: 'Literata', Georgia, serif;
-  font-weight: 300;
-  font-optical-sizing: auto;
-  font-size: 40px;
-  line-height: 1.15;
+.site-title {
+  display: flex;
+  align-items: center;
+  gap: 0.42em;
   margin: 0;
-  color: var(--ink);
+  color: #1c4942;
+  font: 500 64px/1 'Cormorant Garamond', Georgia, serif;
+  text-transform: lowercase;
+}
+
+.site-logo {
+  position: relative;
+  flex: none;
+  width: 0.72em;
+  aspect-ratio: 196 / 250;
+  overflow: hidden;
+  mix-blend-mode: darken;
+}
+
+.site-logo img {
+  /* Frame the pen mark within the supplied artwork. */
+  position: absolute;
+  width: calc(1545 / 196 * 100%);
+  height: auto;
+  left: calc(-260 / 196 * 100%);
+  top: calc(-172 / 250 * 100%);
+  filter: brightness(1.02);
 }
 
 .masthead a {
@@ -173,10 +193,65 @@ body {
 }
 
 .post-entry h2 {
+  position: relative;
   font-family: 'Literata', Georgia, serif;
   font-weight: 400;
   font-size: 26px;
   margin: 0 0 10px;
+}
+
+.latest-label {
+  position: absolute;
+  right: calc(100% + 22px);
+  top: 2px;
+  font: 700 12px/45.5px 'Courier New', Courier, monospace;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  color: var(--ink-soft);
+}
+
+.latest-label-text {
+  font-size: 14px;
+}
+
+.latest-label [aria-hidden] {
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 500;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .latest-label-text {
+    background-image: linear-gradient(110deg, var(--ink-soft) 35%, #aa8442 42%, #e5bd51 47%, #fff1a6 50%, #e5bd51 53%, #aa8442 58%, var(--ink-soft) 65%);
+    background-size: 300% 100%;
+    background-clip: text;
+    color: transparent;
+    animation: latest-glint 2.4s ease-in-out infinite;
+  }
+}
+
+@keyframes latest-glint {
+  from { background-position: 100% 0; }
+  58%, to { background-position: 0 0; }
+}
+
+@media (forced-colors: active) {
+  .latest-label-text {
+    color: inherit;
+  }
+}
+
+@media (max-width: 840px) {
+  .post-entry h2:has(.latest-label) {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .latest-label {
+    position: static;
+    line-height: 1;
+  }
 }
 
 .post-entry h2 a {
@@ -292,9 +367,9 @@ body {
   margin-top: 96px;
   padding-top: 24px;
   border-top: 1px solid var(--line);
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px;
-  color: var(--ink-soft);
+  font: 500 20px/1.75 'Cormorant Garamond', Georgia, serif;
+  color: #1c4942;
+  text-transform: lowercase;
 }
 
 /* -------------------- Responsive -------------------- */
@@ -303,8 +378,8 @@ body {
   .page {
     padding: 64px 20px 80px;
   }
-  .masthead h1 {
-    font-size: 32px;
+  .site-title {
+    font-size: 52px;
   }
   .essay h1 {
     font-size: 30px;
