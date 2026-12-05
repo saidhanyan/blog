@@ -11,8 +11,12 @@
 
 <div class="page">
 
-  <div class="top-mark" aria-hidden="true">&#9679;</div>
-  <div class="top-motto"></div>
+  <header class="essay-masthead">
+    <a class="site-title" href="index.html">
+      <span class="site-logo" aria-hidden="true"><img src="images/Title%20and%20logo.png" alt="" width="1545" height="601"></span>
+      <span id="essay-site-title">Logueum</span>
+    </a>
+  </header>
 
   <a class="back-link" href="index.html">&larr; All essays</a>
 
@@ -29,6 +33,7 @@
 <script src="posts.js"></script>
 <script src="app.js"></script>
 <script>
+  document.getElementById("essay-site-title").textContent = SITE_TITLE;
   document.getElementById("footer-text").textContent = SITE_TITLE;
 
   const slug = getQueryParam("slug");
