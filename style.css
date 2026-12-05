@@ -284,6 +284,13 @@ body {
 
 /* -------------------- Single essay -------------------- */
 
+.essay-masthead .site-title {
+  width: fit-content;
+  margin-bottom: 24px;
+  font-size: 34px;
+  text-decoration: none;
+}
+
 .back-link {
   display: inline-block;
   font-family: 'IBM Plex Mono', monospace;
