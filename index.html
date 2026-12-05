@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Logueum</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,7 +16,10 @@
 
   <header class="masthead">
     <!-- <span class="eyebrow"></span> -->
-    <h1 id="site-title">Logueum</h1>
+    <h1 class="site-title">
+      <span class="site-logo" aria-hidden="true"><img src="images/Title%20and%20logo.png" alt="" width="1545" height="601"></span>
+      <span id="site-title">Logueum</span>
+    </h1>
     <p class="tagline" id="site-tagline"> 
       Logueum is a <span class="definition">
   <a href="https://en.wikipedia.org/wiki/Neoclassical_compound"
@@ -51,12 +55,15 @@
     li.textContent = "Nothing here yet. Open posts.js and write the first one.";
     list.appendChild(li);
   } else {
-    POSTS.forEach((post) => {
+    POSTS.forEach((post, index) => {
       const li = document.createElement("li");
       li.className = "post-entry";
+      const latestLabel = index === 0
+        ? '<span class="latest-label"><span class="latest-label-text">LATEST</span> <span aria-hidden="true">----&gt;</span></span>'
+        : "";
       li.innerHTML = `
         <span class="date">${formatDate(post.date)}</span>
-        <h2><a href="post.html?slug=${encodeURIComponent(post.slug)}">${post.title}</a></h2>
+        <h2>${latestLabel}<a href="post.html?slug=${encodeURIComponent(post.slug)}">${post.title}</a></h2>
         <p class="excerpt">${excerpt(post.content)}</p>
       `;
       list.appendChild(li);
