@@ -179,10 +179,6 @@ body {
   border-color: var(--accent);
 }
 
-.post-entry:last-child {
-  border-bottom: 1px solid var(--line);
-}
-
 .post-entry .date {
   display: block;
   font-family: 'IBM Plex Mono', monospace;
