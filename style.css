@@ -129,6 +129,25 @@ body {
   text-decoration: underline;
 }
 
+.masthead .reader-note {
+  margin: 20px 0 0;
+  color: #3E4A3B;
+  font-family: 'Lora', 'Literata', serif;
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 62ch;
+}
+
+.reader-note h2 {
+  margin: 0 0 4px;
+  color: var(--ink);
+  font: 500 18px/1.3 'Literata', Georgia, serif;
+}
+
+.reader-note p {
+  margin: 0;
+}
+
 .definition {
   position: relative;
   display: inline-block;
