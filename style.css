@@ -113,6 +113,17 @@ body {
   text-decoration: none;
 }
 
+.title-explanation {
+  margin-top: 16px;
+}
+
+.title-explanation summary {
+  width: fit-content;
+  color: var(--ink-soft);
+  font: 400 14px/1.7 'Literata', Georgia, serif;
+  cursor: pointer;
+}
+
 .masthead .tagline {
   margin-top: 16px;
   /* color: var(--ink-soft); */
@@ -422,7 +433,8 @@ body {
 
 /* -------------------- Focus states -------------------- */
 
-a:focus-visible {
+a:focus-visible,
+.title-explanation summary:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
