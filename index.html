@@ -52,7 +52,7 @@
   if (POSTS.length === 0) {
     const li = document.createElement("li");
     li.className = "empty-state";
-    li.textContent = "Nothing here yet. Open posts.js and write the first one.";
+    li.textContent = "Nothing here yet.";
     list.appendChild(li);
   } else {
     POSTS.forEach((post, index) => {
@@ -64,7 +64,7 @@
       li.innerHTML = `
         <span class="date">${formatDate(post.date)}</span>
         <h2>${latestLabel}<a href="post.html?slug=${encodeURIComponent(post.slug)}">${post.title}</a></h2>
-        <p class="excerpt">${excerpt(post.content)}</p>
+        <p class="excerpt">${post.excerpt}</p>
       `;
       list.appendChild(li);
     });

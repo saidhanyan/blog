@@ -53,13 +53,6 @@ function renderContent(raw) {
     .join("\n");
 }
 
-function excerpt(raw, maxLen = 160) {
-  const firstBlock = raw.trim().split(/\n\s*\n/)[0].replace(/^[>#]+\s?/, "");
-  const plain = firstBlock.replace(/\*\*?(.+?)\*\*?/g, "$1").replace(/\n/g, " ");
-  if (plain.length <= maxLen) return plain;
-  return plain.slice(0, maxLen).replace(/\s+\S*$/, "") + "…";
-}
-
 function getQueryParam(name) {
   return new URLSearchParams(window.location.search).get(name);
 }

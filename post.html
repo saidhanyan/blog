@@ -47,6 +47,27 @@
     `;
     document.title = "Not found — " + SITE_TITLE;
   } else {
+    document.title = post.title + " — " + SITE_TITLE;
+    loadEssay(post);
+  }
+
+  async function loadEssay(post) {
+    container.textContent = "Loading essay…";
+
+    let content;
+    try {
+      const response = await fetch(`posts/${encodeURIComponent(post.slug)}.md`);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      content = (await response.text()).replace(/\r\n?/g, "\n");
+    } catch (error) {
+      container.innerHTML = `
+        <h1>Unable to load essay</h1>
+        <p class="content">Please try again later. <a href="index.html">Go back</a>.</p>
+      `;
+      console.error("Unable to load essay:", error);
+      return;
+    }
+
     const readers = post.draftReaders || DEFAULT_DRAFT_READERS;
     const readersLine = readers && readers.length
       ? `<p class="draft-thanks">Thanks to ${formatNameList(readers)} for reading the drafts of this one.</p>`
@@ -55,14 +76,13 @@
     container.innerHTML = `
       <span class="date">${formatDate(post.date)}</span>
       <h1>${post.title}</h1>
-      <div class="content">${renderContent(post.content)}</div>
+      <div class="content">${renderContent(content)}</div>
       <div class="essay-end">
         ${readersLine}
         <p class="thanks"></p>
         <a class="back-link" href="index.html">&larr; All essays</a>
       </div>
     `;
-    document.title = post.title + " — " + SITE_TITLE;
   }
 </script>
 
