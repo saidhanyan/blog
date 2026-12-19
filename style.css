@@ -397,6 +397,15 @@ body {
 /* -------------------- Responsive -------------------- */
 
 @media (max-width: 480px) {
+  .post-entry h2:has(.latest-label) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  .latest-label [aria-hidden] {
+    display: none;
+  }
+
   .page {
     padding: 64px 20px 80px;
   }
